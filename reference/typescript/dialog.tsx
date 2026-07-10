@@ -1,5 +1,6 @@
 // Source: https://ui.shadcn.com/r/styles/new-york-v4/dialog.json
 // shadcn/ui — MIT License, Copyright (c) 2023 shadcn
+// Upstream dependencies (shadcn-ui/ui apps/v4/registry.json, 2026-07-10): registry []; npm [@radix-ui/react-dialog] — Upstream lists no registry deps; the pinned source renders the close Button.
 "use client"
 
 import * as React from "react"
