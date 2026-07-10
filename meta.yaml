@@ -1,0 +1,11 @@
+name: dialog
+org: shadcn-spex
+version: 0.1.0
+description: "Pins the shadcn/ui Dialog contract: a modal role=\"dialog\" window that traps focus, closes on Escape, outside pointer-down, or any Close control, returns focus to its trigger, and stamps data-slot on every part."
+license: MIT
+repository: https://github.com/shadcn-spex/dialog
+languages: [en]
+reference:
+  typescript:
+    agent: Claude Code
+    model: claude-fable-5
